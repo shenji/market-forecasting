@@ -42,7 +42,7 @@ if __name__ == "__main__":
     path = download_series(
         "SP500",
         "2017-01-01",
-        "2025-12-31"
+        "2026-12-08"
     )
 
     print(f"Saved to: {path}")
